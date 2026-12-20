@@ -3,8 +3,8 @@
 Разрабатываю и внедряю AI-решения и инструменты автоматизации, которые экономят время,
 сокращают расходы и ускоряют бизнес-процессы в компаниях любого масштаба.
 
-**Специализация:** Интеграция ИИ в продажи, клиентский сервис и бизнес-автоматизацию
-(GPT, LLaMA, Telegram-боты, Google Sheets, Zapier, Make, n8n, Voiceflow, Replit).
+**Специализация:** внедрение ИИ в продажи и клиентский сервис; сборка рабочих
+инструментов — боты, локальные порталы, сверка данных и отчёты — от брифа до обучения команды.
 
 ---
 
@@ -51,12 +51,12 @@ OpenAI (GPTs, DALL-E, Whisper) | LLaMA | YandexGPT | Claude | Gemini | Hugging F
 LangChain | ElevenLabs | Fine-tuning | Prompt Engineering
 
 **Разработка и инфраструктура:**
-Python (в т.ч. только stdlib — сервисы без зависимостей) | FastAPI | Jupyter | MySQL |
-PostgreSQL (psycopg2) | Docker Compose | Git | GitHub | Make | Zapier | Google Sheets |
-Google Docs | Voiceflow | Bootstrap
+Python (в т.ч. сервисы только на stdlib — без зависимостей) | FastAPI | Jupyter |
+PostgreSQL (psycopg2) | SQLite | Docker Compose | Git/GitHub | REST API |
+Google Sheets/Docs
 
-**SMM и автоматизация:**
-Telegram API | VK API | n8n | Email/SMS API
+**Автоматизация и интеграции:**
+n8n (в т.ч. self-hosted) | Telegram API | VK API | REST-интеграции сторонних сервисов
 
 ---
 
